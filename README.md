@@ -1,23 +1,12 @@
 
-# Hi, I'm Reathloo 👋
-
-I'm a junior developer who enjoys building practical tools and learning by shipping.
-
-My current focus is **Go**, terminal tooling, and clean developer experiences. I also work with **C#/.NET**, PostgreSQL, and the everyday tools that keep projects moving.
-
-## What I'm working on
-
-- 🛠️ Building **Shellux**, a Go-based terminal companion
-- 🧪 Improving my skills through small, focused projects
-- 📚 Learning more about systems, automation, and maintainable software
 
 ## Tech stack
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 ## GitHub stats
 
