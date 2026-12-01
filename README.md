@@ -8,8 +8,7 @@
 </p>
 
 <p align="center">
-  I build focused tools for macOS, the terminal and the web.<br />
-  <sub>Practical, privacy-minded and built with care.</sub>
+  No grand platforms. Just tools that solve something.
 </p>
 
 <p align="center">
@@ -27,14 +26,14 @@
   <a href="https://github.com/reathloo?tab=repositories">
     <img
       height="165"
-      src="https://github-stats-extended.vercel.app/api/top-langs?username=reathloo&hide_progress=true&langs_count=6&hide_values=true&theme=dark&hide_border=true&title_color=C0A461"
+      src="https://github-stats-extended.vercel.app/api/top-langs?username=reathloo&hide_progress=true&langs_count=8&hide_values=true&theme=dark"
       alt="Most used languages"
     />
   </a>
   <a href="https://github.com/reathloo">
     <img
       height="165"
-      src="https://github-stats-extended.vercel.app/api?username=reathloo&hide_rank=true&hide_title=true&show_icons=true&include_all_commits=true&theme=dark&hide_border=true&title_color=C0A461&icon_color=C0A461"
+      src="https://github-stats-extended.vercel.app/api?username=reathloo&hide_rank=true&show_icons=true&include_all_commits=true&theme=dark"
       alt="GitHub statistics"
     />
   </a>
