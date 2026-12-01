@@ -1,25 +1,41 @@
+<p align="center">
+  <a href="https://github.com/reathloo">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Oswald&size=28&duration=2800&pause=1200&color=C0A461&center=true&vCenter=true&width=520&height=70&lines=Hi%2C+I%E2%80%99m+reathloo+%F0%9F%91%8B;Building+software+I+use+myself."
+      alt="Hi, I’m reathloo — building software I use myself"
+    />
+  </a>
+</p>
 
+<p align="center">
+  I build focused tools for macOS, the terminal and the web.<br />
+  <sub>Practical, privacy-minded and built with care.</sub>
+</p>
 
-## Tech stack
+<p align="center">
+  <a href="https://github.com/tandpfun/skill-icons#readme">
+    <img
+      src="https://skillicons.dev/icons?i=cs,dotnet,golang,swift,bash&theme=dark"
+      alt="C#, .NET, Go, Swift and Bash"
+    />
+  </a>
+</p>
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+<br />
 
-## GitHub stats
-
-![](https://github-readme-stats.shion.dev/api?username=reathloo&theme=gotham&hide_border=true&include_all_commits=false&count_private=true)
-<br/>
-![](https://streak-stats.demolab.com/?user=reathloo&theme=gotham&hide_border=true)
-<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=reathloo&theme=gotham&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
-
-## GitHub trophies
-
-![](https://github-profile-trophy.vercel.app/?username=reathloo&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-[![Profile views](https://komarev.com/ghpvc/?username=reathloo&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <a href="https://github.com/reathloo?tab=repositories">
+    <img
+      height="165"
+      src="https://github-stats-extended.vercel.app/api/top-langs?username=reathloo&hide_progress=true&langs_count=6&hide_values=true&theme=dark&hide_border=true&title_color=C0A461"
+      alt="Most used languages"
+    />
+  </a>
+  <a href="https://github.com/reathloo">
+    <img
+      height="165"
+      src="https://github-stats-extended.vercel.app/api?username=reathloo&hide_rank=true&hide_title=true&show_icons=true&include_all_commits=true&theme=dark&hide_border=true&title_color=C0A461&icon_color=C0A461"
+      alt="GitHub statistics"
+    />
+  </a>
+</p>
