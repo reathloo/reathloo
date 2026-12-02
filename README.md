@@ -8,10 +8,6 @@
 </p>
 
 <p align="center">
-  No grand platforms. Just tools that solve something.
-</p>
-
-<p align="center">
   <a href="https://github.com/tandpfun/skill-icons#readme">
     <img
       src="https://skillicons.dev/icons?i=cs,dotnet,golang,swift,bash&theme=dark"
