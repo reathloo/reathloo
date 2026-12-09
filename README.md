@@ -29,7 +29,7 @@
   <a href="https://github.com/reathloo">
     <img
       height="165"
-      src="https://github-stats-extended.vercel.app/api?username=reathloo&hide_rank=true&show_icons=true&include_all_commits=true&theme=dark"
+      src="https://github-stats-extended.vercel.app/api?username=reathloo&hide_rank=true&custom_title=My%20GitHub%20stats&show_icons=true&include_all_commits=true&theme=dark"
       alt="GitHub statistics"
     />
   </a>
