@@ -34,3 +34,22 @@
     />
   </a>
 </p>
+
+<br />
+
+<h3 align="center">⛳ Code Golf</h3>
+
+<p align="center">
+  <a href="https://code.golf/golfers/reathloo">
+    <img src="https://code.golf/api/golfers/reathloo/badges/holes.svg" alt="Code Golf holes" />
+    <img src="https://code.golf/api/golfers/reathloo/badges/langs.svg" alt="Code Golf languages" />
+    <img src="https://code.golf/api/golfers/reathloo/badges/cheevos.svg" alt="Code Golf achievements" />
+    <img src="https://code.golf/api/golfers/reathloo/badges/gold-medals.svg" alt="Code Golf gold medals" />
+    <img src="https://code.golf/api/golfers/reathloo/badges/silver-medals.svg" alt="Code Golf silver medals" />
+    <img src="https://code.golf/api/golfers/reathloo/badges/bronze-medals.svg" alt="Code Golf bronze medals" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://code.golf/golfers/reathloo">View my Code Golf profile →</a>
+</p>
