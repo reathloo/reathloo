@@ -52,6 +52,7 @@
     <img src="https://code.golf/api/golfers/reathloo/badges/gold-medals.svg" alt="Code Golf gold medals" />
     <img src="https://code.golf/api/golfers/reathloo/badges/silver-medals.svg" alt="Code Golf silver medals" />
     <img src="https://code.golf/api/golfers/reathloo/badges/bronze-medals.svg" alt="Code Golf bronze medals" />
+    <img src="https://code.golf/api/golfers/reathloo/badges/diamonds.svg" alt="Code Golf diamonds" />
   </a>
 </p>
 
