@@ -42,14 +42,12 @@
 <p align="center">
   <a href="https://code.golf/golfers/reathloo">
     <img src="https://code.golf/api/golfers/reathloo/badges/bytes.svg" alt="Code Golf score in bytes" />
-    <img src="https://code.golf/api/golfers/reathloo/badges/chars.svg" alt="Code Golf score in characters" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://code.golf/golfers/reathloo">
     <img src="https://code.golf/api/golfers/reathloo/badges/holes.svg" alt="Code Golf holes" />
-    <img src="https://code.golf/api/golfers/reathloo/badges/langs.svg" alt="Code Golf languages" />
     <img src="https://code.golf/api/golfers/reathloo/badges/cheevos.svg" alt="Code Golf achievements" />
     <img src="https://code.golf/api/golfers/reathloo/badges/gold-medals.svg" alt="Code Golf gold medals" />
     <img src="https://code.golf/api/golfers/reathloo/badges/silver-medals.svg" alt="Code Golf silver medals" />
@@ -59,6 +57,5 @@
 
 <p align="center">
   <a href="https://code.golf/golfers/reathloo">Profile</a>
-  · <a href="https://code.golf/rankings/holes/all/all/bytes">Bytes leaderboard</a>
-  · <a href="https://code.golf/rankings/holes/all/all/chars">Characters leaderboard</a>
+  · <a href="https://code.golf/rankings/holes/all/all/bytes">Leaderboard</a>
 </p>
