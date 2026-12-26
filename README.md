@@ -30,9 +30,9 @@
 
 <p align="center">
   <a href="https://code.golf/golfers/reathloo">
-    <img src="https://code.golf/api/golfers/reathloo/badges/bytes.svg" alt="Code Golf score in bytes" />
+    <img src="assets/code-golf/bytes.svg" alt="Code Golf score in bytes" />
   </a>
   <a href="https://code.golf/golfers/reathloo">
-    <img src="https://code.golf/api/golfers/reathloo/badges/diamonds.svg" alt="Code Golf diamonds" />
+    <img src="assets/code-golf/diamonds.svg" alt="Code Golf diamonds" />
   </a>
 </p>
